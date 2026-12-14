@@ -1,0 +1,4 @@
+interface:
+  display_name: "Chat2Project"
+  short_description: "把当前 Codex 对话转成项目，保留决策、待办和原对话"
+  default_prompt: "用 $chat2project 把当前对话正式立项，整理已定事项和下一步，核对项目归属及工作目录。"

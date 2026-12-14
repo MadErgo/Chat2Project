@@ -1,0 +1,7 @@
+.DS_Store
+.obsidian/
+.trash/
+handoff.local/
+__pycache__/
+*.py[cod]
+.venv/
