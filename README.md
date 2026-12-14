@@ -66,6 +66,10 @@ Chat2Project 会为读书会建一个独立目录，把已经拍板的事、还�
 python3 -m unittest discover -s tests -v
 ```
 
+## 开源许可
+
+Chat2Project 采用 [MIT 许可证](LICENSE)。你可以将它用于商业项目，也可以修改后闭源分发。复制或分发本项目的全部或实质性部分时，请保留版权声明和许可声明。
+
 ---
 
 **English** · Turn a Codex chat into a project with a Markdown handoff, decisions and next steps. Install with the prompt above, then try `$chat2project Turn this chat into a project in ~/Projects/BookClub. Use English headings.` Moving the original chat requires Codex desktop project tools and may require your confirmation.
